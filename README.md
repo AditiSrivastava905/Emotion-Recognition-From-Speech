@@ -1,33 +1,49 @@
-# Emotion Recognition System
+# 🎤 Speech Emotion Recognition System
 
-## About
-This project detects human emotions from facial expressions using machine learning / deep learning.  
-It can identify emotions like happy, sad, angry, and neutral.
+## 📌 About
+This project detects human emotions from speech/audio signals using Machine Learning / Deep Learning. It extracts audio features and predicts emotions like Happy 😄, Sad 😢, Angry 😠, and Neutral 😐 from voice input.
 
-## Features
-- Detects emotions from images or webcam
-- Classifies basic human emotions
-- Uses Python and machine learning
+## ✨ Features
+- 🎧 Emotion detection from speech/audio files
+- 🤖 Uses trained deep learning model (.h5 file)
+- 📊 Feature extraction using audio processing
+- ⚡ Fast emotion prediction
 
-## Technologies Used
-- Python
-- OpenCV
-- NumPy
-- TensorFlow / Keras
+## 🛠️ Technologies Used
+- Python 🐍
+- Librosa 🎵
+- NumPy 🔢
+- TensorFlow / Keras 🤖
 
-## How to Run
-1. Install requirements:
-   pip install -r requirements.txt
+## 📂 Project Structure
+project/  
+├── dataset/  
+├── classes.py  
+├── emotion_model.h5  
+├── train.py  
+├── predict.py  
 
-2. Run training file:
-   python train.py
+## 🚀 How to Run
 
-3. Run prediction:
-   python predict.py
+1. Install dependencies:  
+pip install -r requirements.txt  
 
-## Output
-It shows the detected emotion from the input image or live camera.
+2. Train the model (optional if already trained):  
+python train.py  
 
-## Author
-Aditi Srivastava 
-GitHub: https://github.com/AditiSrivastava905
+3. Run prediction:  
+python predict.py  
+
+## 🎯 Files Explanation
+- dataset/ → Contains audio data for training/testing  
+- classes.py → Defines emotion labels/classes  
+- emotion_model.h5 → Saved trained model  
+- train.py → Script to train the model  
+- predict.py → Script to test emotion prediction  
+
+## 👩‍💻 Author
+Aditi Srivastava
+GitHub: https://github.com/AditiSrivastava905  
+
+## 📌 Note
+This project is for learning and academic purpose.
